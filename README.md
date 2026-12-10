@@ -4,6 +4,8 @@
 
 Zero dependencies (Python 3.9+ stdlib only). Runs in 3 seconds against any public Shopify storefront.
 
+![Shopify Zero-Weight Freight Leak Auditor Demo](./demo.gif)
+
 ---
 
 ## Why We Built This
